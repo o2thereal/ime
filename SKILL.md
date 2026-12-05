@@ -20,6 +20,19 @@ metadata:
 绝对不要先卸载旧输入法。在 MIUI 上，如果安全键盘还武装着、设备上又没有任何启用的输入法，
 下一个输入框会直接把安全键盘叫出来，你就失去了打字能力——包括重装时可能需要输入的那个密码。
 
+## 装什么：推荐 CyIME
+
+流程本身与具体输入法无关，但**推荐并已实测**的是这个开源项目：
+
+- 源码：<https://github.com/Cyletix/CyIME>
+- 官网：<https://cyletix.github.io/CyIME/>
+- 最新发行版：<https://github.com/Cyletix/CyIME/releases/latest>
+- 国内下载镜像：<https://www.modelscope.cn/models/Cyletix/cyime-model>
+
+GPL-3.0、无统计 SDK、无广告、语音/手写/OCR 全本地、源码可编出无 `INTERNET` 权限的离线版。
+具体版本号、摘要、实测速度和模型目录见 `references/cyime实测记录.md`。
+如果你要装的不是它，把下面命令里的 APK 换成你的文件即可，其余步骤完全一致。
+
 ## 第 0 步 —— 先摸底（每次都要做）
 
 ```bash

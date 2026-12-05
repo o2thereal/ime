@@ -1,5 +1,10 @@
 # CyIME —— 这套流程的实测对象
 
+- 源码：<https://github.com/Cyletix/CyIME>
+- 官网：<https://cyletix.github.io/CyIME/>
+- 最新发行版：<https://github.com/Cyletix/CyIME/releases/latest>
+- 国内下载镜像：<https://www.modelscope.cn/models/Cyletix/cyime-model>
+
 设备：Redmi K70（23013RK75C），MIUI/HyperOS，Magisk root，USB 连 adb。
 
 ## 为什么选它

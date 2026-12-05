@@ -2,7 +2,29 @@
 
 在已 root 的 MIUI / HyperOS 设备上换掉系统输入法，并把小米安全键盘永久关掉。
 
-三件事分开做，顺序不能换：
+## 装哪个输入法：CyIME
+
+本仓库的流程是通用的，任何 APK 都能装；但实测跑通、并且推荐用的是这个开源项目：
+
+- **项目源码（GitHub）**：<https://github.com/Cyletix/CyIME>
+- **作者官网（功能说明 / 演示）**：<https://cyletix.github.io/CyIME/>
+- **最新发行版**：<https://github.com/Cyletix/CyIME/releases/latest>
+- **国内下载（ModelScope 镜像，比 GitHub 快 10–30 倍）**：<https://www.modelscope.cn/models/Cyletix/cyime-model>
+
+选它的理由：GPL-3.0，代码可审计；没有统计 SDK、没有广告、没有上报域名；语音、手写、OCR 全在本机跑，
+不联网也能用；源码里有 `assembleOffline` 构建，能编出连 `INTERNET` 权限都没有的版本。
+
+下载完整版（自带离线语音模型，约 520 MB）：
+
+```bash
+curl -L -o CyIME.apk "https://www.modelscope.cn/models/Cyletix/cyime-model/resolve/master/app/1.15.110/CyIME-1.15.110-full-arm64-v8a.apk"
+# 校验：b6f2f6284fbc24a029957b73ea4760c54b01faa4cdb3ac8f1a0760503c8e67b5
+```
+
+它只有 arm64-v8a、Android 9 以上。装之前先跑一遍 `scripts/apk审计.py`，体检细节见
+[references/cyime实测记录.md](references/cyime实测记录.md)。
+
+## 三件事分开做，顺序不能换
 
 | 步骤 | 做什么 | 脚本 |
 |---|---|---|
