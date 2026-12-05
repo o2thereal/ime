@@ -5,7 +5,7 @@
 #   ./install-ime.sh ime.apk                      # auto-detect package and service
 #   ./install-ime.sh ime.apk --no-audio           # text-only IME
 #   ./install-ime.sh ime.apk --package com.x.y --service com.x.y/.ImeService
-#   ./install-ime.sh ime.apk --serial bc4f6910
+#   ./install-ime.sh ime.apk --serial ABC12345
 set -uo pipefail
 
 APK=""; PKG=""; SVC=""; SERIAL=""; AUDIO=1

@@ -1,4 +1,4 @@
-# android-ime-switch
+# ime
 
 在已 root 的 MIUI / HyperOS 设备上换掉系统输入法，并把小米安全键盘永久关掉。
 
@@ -18,8 +18,8 @@
 ## 快速开始
 
 ```bash
-git clone https://github.com/o2thereal/android-ime-switch.git
-cd android-ime-switch
+git clone https://github.com/o2thereal/ime.git
+cd ime
 
 # 一次跑完
 ./run-all.sh CyIME.apk com.baidu.input_mi <serial>

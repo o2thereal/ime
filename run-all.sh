@@ -6,7 +6,7 @@ set -uo pipefail
 APK="${1:-}"; OLD="${2:-}"; SERIAL="${3:-}"
 [ -z "$APK" ] || [ -z "$OLD" ] && {
     echo "usage: $0 <new-ime.apk> <old.package> [serial]"; echo
-    echo "example: $0 CyIME.apk com.baidu.input_mi bc4f6910"; exit 2; }
+    echo "example: $0 CyIME.apk com.baidu.input_mi ABC12345"; exit 2; }
 
 S="$(dirname "$0")/scripts"
 SER=(); [ -n "$SERIAL" ] && SER=(--serial "$SERIAL")
